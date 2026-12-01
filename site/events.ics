@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-24-kids-class@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;TZID=America/Vancouver:20261124T170000
 DTEND;TZID=America/Vancouver:20261124T180000
 RRULE:FREQ=WEEKLY;BYDAY=TU,TH
@@ -41,7 +41,7 @@ URL:https://clearwatermma.ca/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24-adult-class@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;TZID=America/Vancouver:20261124T180000
 DTEND;TZID=America/Vancouver:20261124T193000
 RRULE:FREQ=WEEKLY;BYDAY=TU,TH
@@ -52,125 +52,8 @@ DESCRIPTION:Judo and Brazilian jiu jitsu\, adults and teens. Beginners welc
 URL:https://clearwatermma.ca/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-11-20-judo-alberta-introductory-referee-seminar--lethbridge-@jiuji
- tsu.designspore.co
-DTSTAMP:20261121T071948Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Judo Alberta Introductory Referee Seminar (Lethbridge) (JUDO course
- )
-LOCATION:Lethbridge Kyodokan Judo Club\, Lethbridge\, AB
-DESCRIPTION:Judo Alberta · Judo Alberta post: Friday Nov 20\, 7:00 PM\; co
- ntact Jennifer Parker to register. (Event calendar/schedule list it on Nov
-  21 alongside the Florence Senda Cup.) · https://judoalberta.com/
-URL:https://judoalberta.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-20-nccp-dojo-assistant---dojo-instructor-course--burnaby-@jiuji
- tsu.designspore.co
-DTSTAMP:20261121T071948Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261123
-SUMMARY:NCCP Dojo Assistant / Dojo Instructor Course (Burnaby) (JUDO course
- )
-LOCATION:Odd Squad Productions Society / Police Judo\, 5487 Lane St\, Burna
- by\, BC
-DESCRIPTION:Judo BC · Listed on Judo BC events calendar\; register via the
-  Coach.ca Locker. · https://thelocker.coach.ca/event/registration/15858
-URL:https://thelocker.coach.ca/event/registration/15858
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-20-nccp-dojo-assistant---dojo-instructor-course--mile-zero-@jiu
- jitsu.designspore.co
-DTSTAMP:20261121T071948Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261123
-SUMMARY:NCCP Dojo Assistant / Dojo Instructor Course (Mile Zero) (JUDO cour
- se)
-LOCATION:Mile Zero Judo Club\, Dawson Creek\, BC
-DESCRIPTION:Judo BC · Listed on Judo BC events calendar\; register via the
-  Coach.ca Locker. City inferred from club name (Mile Zero = Dawson Creek).
-  · https://thelocker.coach.ca/event/registration/15868
-URL:https://thelocker.coach.ca/event/registration/15868
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-21-alberta-grappling-open@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261123
-SUMMARY:Alberta Grappling Open (BJJ tournament)
-LOCATION:Alavanca Shawnessy\, 14315 Macleod Trail S\, Calgary\, AB
-DESCRIPTION:Alavanca Shawnessy · Gi round-robin submission tournament\; ki
- ds\, youth and adult divisions. · https://smoothcomp.com/en/event/32162
-URL:https://smoothcomp.com/en/event/32162
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-21-compnet-nationals-canada-2026@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:Compnet Nationals Canada 2026 (BJJ tournament) [tentative]
-LOCATION:Burnaby\, BC
-DESCRIPTION:Compnet · Date not yet confirmed by the organiser\; check befo
- re you travel. · Gi\, no-gi and kids (per BJJ Calendar / BJJCompFinder). 
- · https://compnet.smoothcomp.com/en/event/35189
-URL:https://compnet.smoothcomp.com/en/event/35189
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-21-florence-senda-cup--junior-tournament-@jiujitsu.designspore.
- co
-DTSTAMP:20261121T071948Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:Florence Senda Cup (junior tournament) (JUDO tournament)
-LOCATION:Lethbridge\, AB
-DESCRIPTION:Judo Alberta / Lethbridge · U10\, U12\, U14\, yellow belt and 
- up. Registration deadline (Nov 13) has passed. · https://judoalberta.com/
- index.php/event-calendar/
-URL:https://judoalberta.com/index.php/event-calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-21-provincial-referee-b---c-grading--lethbridge-@jiujitsu.desig
- nspore.co
-DTSTAMP:20261121T071948Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:Provincial Referee B & C Grading (Lethbridge) (JUDO course)
-LOCATION:Lethbridge\, AB
-DESCRIPTION:Judo Alberta · Held at the Florence Senda Cup\; candidates mus
- t register interest in advance. · https://judoalberta.com/index.php/event
- -calendar/
-URL:https://judoalberta.com/index.php/event-calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-22-thompson-okanagan-regional-practice--judo-bc-@jiujitsu.desig
- nspore.co
-DTSTAMP:20261121T071948Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:Thompson-Okanagan Regional Practice (Judo BC) (JUDO open mat)
-LOCATION:Kelowna Judo Club (dojo)\, Kelowna\, BC
-DESCRIPTION:Judo BC · Judo BC regional practice\, 10:00-12:00. Regional te
- am training for Judo BC members - check with Judo BC/Kelowna Judo Club bef
- ore bringing visitors. · https://www.judobc.ca/events-calendar/
-URL:https://www.judobc.ca/events-calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-thompson-okanagan-regional-practice--judo-bc-@jiujitsu.desig
- nspore.co
-DTSTAMP:20261121T071948Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Thompson-Okanagan Regional Practice (Judo BC) (JUDO open mat)
-LOCATION:Kelowna Judo Club (dojo)\, Kelowna\, BC
-DESCRIPTION:Judo BC · Judo BC regional practice\, 10:00-12:00. Regional te
- am training for Judo BC members - check with Judo BC/Kelowna Judo Club bef
- ore bringing visitors. · https://www.judobc.ca/events-calendar/
-URL:https://www.judobc.ca/events-calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-2026-christmas-cup@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:2026 Christmas Cup (JUDO tournament)
@@ -183,7 +66,7 @@ URL:https://judocanada.dokume.app/#/events_registration/register/4478
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-2026-steveston-junior-shiai@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:2026 Steveston Junior Shiai (JUDO tournament)
@@ -194,7 +77,7 @@ URL:https://www.judobc.ca/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-ava-ultra-2026@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:AVA Ultra 2026 (GRAPPLING tournament)
@@ -207,7 +90,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-judo-alberta-yudansha--black-belt--grading@jiujitsu.designsp
  ore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Judo Alberta Yudansha (Black Belt) Grading (JUDO grading)
@@ -220,7 +103,7 @@ URL:https://judoalberta.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-triple-crown-submission-series-2@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Triple Crown Submission Series 2 (GRAPPLING tournament)
@@ -232,21 +115,22 @@ URL:https://smoothcomp.com/en/event/30126
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-judo-alberta-winter-camp@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261213
 SUMMARY:Judo Alberta Winter Camp (JUDO camp) [tentative]
 LOCATION:Lethbridge\, AB
 DESCRIPTION:Judo Alberta · Date not yet confirmed by the organiser\; check
   before you travel. · Inter-provincial camp\; from draft season schedule.
-  · https://judoalberta.com/wp-content/uploads/2026/08/Final-2026-2027-DRA
- FT-Judo-AB-Event-Schedule.Aug-28.pdf
+  Judo Alberta event calendar (checked 2026-12-01) lists Dec 11-12. · http
+ s://judoalberta.com/wp-content/uploads/2026/08/Final-2026-2027-DRAFT-Judo-
+ AB-Event-Schedule.Aug-28.pdf
 URL:https://judoalberta.com/wp-content/uploads/2026/08/Final-2026-2027-DRAF
  T-Judo-AB-Event-Schedule.Aug-28.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-eyjs-monthly---intro-referee-seminar@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:EYJS Monthly + Intro Referee Seminar (JUDO tournament) [tentative]
@@ -262,7 +146,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-thompson-okanagan-regional-practice--judo-bc-@jiujitsu.desig
  nspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Thompson-Okanagan Regional Practice (Judo BC) (JUDO open mat)
@@ -274,7 +158,7 @@ URL:https://www.judobc.ca/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-bc-absolute-christmas-classic@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:BC Absolute Christmas Classic (BJJ tournament)
@@ -286,19 +170,18 @@ URL:https://smoothcomp.com/en/event/36069
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-true-north-championship@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 SUMMARY:True North Championship (BJJ tournament)
-LOCATION:McKinnon Building\, University of Victoria\, 11 Gabriola Rd\, Vict
- oria\, BC
+LOCATION:McKinnon Building\, University of Victoria\, Victoria\, BC
 DESCRIPTION:True North Martial Arts Challenge · Multi-style event includin
  g youth BJJ (U18\, IBJJF rules). · https://smoothcomp.com/en/event/34557
 URL:https://smoothcomp.com/en/event/34557
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-2026-okanagan-winter-camp@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261229
 SUMMARY:2026 Okanagan Winter Camp (JUDO camp)
@@ -309,7 +192,7 @@ URL:https://www.judobc.ca/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-2026-lower-mainland-winter-camp@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261230
 SUMMARY:2026 Lower Mainland Winter Camp (JUDO camp)
@@ -320,7 +203,7 @@ URL:https://www.judobc.ca/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-2026-northern-winter-camp@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:2026 Northern Winter Camp (JUDO camp)
@@ -331,7 +214,7 @@ URL:https://www.judobc.ca/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-2026-vancouver-island-winter-camp@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261230
 SUMMARY:2026 Vancouver Island Winter Camp (JUDO camp)
@@ -342,7 +225,7 @@ URL:https://www.judobc.ca/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-eyjs-monthly---intro-referee-seminar@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:EYJS Monthly + Intro Referee Seminar (JUDO tournament) [tentative]
@@ -358,7 +241,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-judo-bc-winter-2027-black-belt-grading@jiujitsu.designspore.
  co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Judo BC Winter 2027 Black Belt Grading (JUDO grading)
@@ -369,7 +252,7 @@ URL:https://www.judobc.ca/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-ava-victoria-2027@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:AVA Victoria 2027 (GRAPPLING tournament)
@@ -381,7 +264,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-judo-alberta-provincial-training-camp--edmonton-@jiujitsu.de
  signspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270131
 SUMMARY:Judo Alberta Provincial Training Camp (Edmonton) (JUDO camp) [tenta
@@ -396,7 +279,7 @@ URL:https://judoalberta.com/wp-content/uploads/2026/08/Final-2026-2027-DRAF
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-grappling-industries-vancouver@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Grappling Industries Vancouver (BJJ tournament)
@@ -406,8 +289,21 @@ DESCRIPTION:Grappling Industries · Gi and no-gi round robin. · https://gr
 URL:https://grapplingindustries.smoothcomp.com/en/event/29927
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-05-nccp-dojo-assistant---dojo-instructor-course--abbotsford-@ji
+ ujitsu.designspore.co
+DTSTAMP:20261201T162056Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:NCCP Dojo Assistant / Dojo Instructor Course (Abbotsford) (JUDO cou
+ rse)
+LOCATION:Abbotsford Judo Club\, 31410 MacLure Rd\, Abbotsford\, BC
+DESCRIPTION:Judo BC · Listed on Judo BC events calendar\; register via the
+  Coach.ca Locker. · https://thelocker.coach.ca/event/registration/16307
+URL:https://thelocker.coach.ca/event/registration/16307
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-06-bc-absolute--okanagan-absolute@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:BC Absolute: Okanagan Absolute (BJJ tournament)
@@ -419,7 +315,7 @@ URL:https://www.instagram.com/p/DfAcZZVJQpf/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-eyjs-monthly---intro-referee-seminar@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:EYJS Monthly + Intro Referee Seminar (JUDO tournament) [tentative]
@@ -435,7 +331,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-intro-referee-seminar---provincial-referee-b-c-grading--calg
  ary-@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Intro Referee Seminar + Provincial Referee B/C Grading (Calgary) (J
@@ -450,7 +346,7 @@ URL:https://judoalberta.com/wp-content/uploads/2026/08/Final-2026-2027-DRAF
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-rocky-mountain-judo-tournament@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Rocky Mountain Judo Tournament (JUDO tournament) [tentative]
@@ -465,7 +361,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-19-judo-alberta-provincial-training-camp--calgary-@jiujitsu.des
  ignspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270221
 SUMMARY:Judo Alberta Provincial Training Camp (Calgary) (JUDO camp) [tentat
@@ -480,7 +376,7 @@ URL:https://judoalberta.com/wp-content/uploads/2026/08/Final-2026-2027-DRAF
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-prime-bjj-series-17@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:PRIME BJJ Series 17 (BJJ tournament) [tentative]
@@ -492,7 +388,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-okanagan-fight-night-9---kids-open-weight-bjj-division@jiuji
  tsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Okanagan Fight Night 9 - kids open-weight BJJ division (BJJ tournam
@@ -511,7 +407,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-2027-decentralized-spring-bc-training-camp@jiujitsu.designsp
  ore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270302
 SUMMARY:2027 Decentralized Spring BC Training Camp (JUDO camp)
@@ -521,8 +417,19 @@ DESCRIPTION:Judo BC · Locations not yet listed. · https://www.judobc.ca/e
 URL:https://www.judobc.ca/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-03-06-compnet-vancouver-legacy-2027@jiujitsu.designspore.co
+DTSTAMP:20261201T162056Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Compnet Vancouver Legacy 2027 (BJJ tournament)
+LOCATION:BCIT Recreation Services\, 3700 Willingdon Ave\, Burnaby\, BC
+DESCRIPTION:Compnet Pacific Northwest · Gi and no-gi. Gracie Barra CompNet
+  series. · https://compnet.smoothcomp.com/en/event/35547
+URL:https://compnet.smoothcomp.com/en/event/35547
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-03-06-true-north-grappling-spring-open@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:True North Grappling Spring Open (BJJ tournament)
@@ -534,7 +441,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-12-2027-matsuru-pacific-international-judo-championships@jiujit
  su.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270315
 SUMMARY:2027 Matsuru Pacific International Judo Championships (JUDO tournam
@@ -547,7 +454,7 @@ URL:https://judocanada.org/events/2027-pacific-international/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13-ava-legends-2027@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:AVA Legends 2027 (GRAPPLING tournament)
@@ -558,7 +465,7 @@ URL:https://avagrappling.smoothcomp.com/en/event/34635
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13-ava-origins-2027@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:AVA Origins 2027 (GRAPPLING tournament)
@@ -569,7 +476,7 @@ URL:https://avagrappling.smoothcomp.com/en/event/34640
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13-sio-bc-junior-championships-2027@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:SIO BC Junior Championships 2027 (BJJ tournament) [tentative]
@@ -582,7 +489,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13-titanium-grappling-camrose--x-mvm-academy-@jiujitsu.designsp
  ore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Titanium Grappling Camrose (x MVM Academy) (BJJ tournament)
@@ -593,7 +500,7 @@ URL:https://smoothcomp.com/en/event/35604
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-19-2027-edmonton-international@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270322
 SUMMARY:2027 Edmonton International (JUDO tournament)
@@ -606,7 +513,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-19-national-referee-seminar--edmonton-international-@jiujitsu.d
  esignspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270322
 SUMMARY:National Referee Seminar (Edmonton International) (JUDO course) [te
@@ -621,7 +528,7 @@ URL:https://judoalberta.com/wp-content/uploads/2026/08/Final-2026-2027-DRAF
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-02-prince-george-open--judo-@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270404
 SUMMARY:Prince George Open (judo) (JUDO tournament) [tentative]
@@ -637,7 +544,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-03-jiu-jitsu-bc-provincial-championships--first-edition-@jiujit
  su.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Jiu Jitsu BC Provincial Championships (first edition) (BJJ tourname
@@ -651,7 +558,7 @@ URL:https://www.instagram.com/p/DehbO1FTh_h/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-09-judo-bc-provincial-championships@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270412
 SUMMARY:Judo BC Provincial Championships (JUDO tournament)
@@ -661,7 +568,7 @@ URL:https://www.judobc.ca/events-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-23-judo-alberta-inter-provincial-camp@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270426
 SUMMARY:Judo Alberta Inter-Provincial Camp (JUDO camp) [tentative]
@@ -676,7 +583,7 @@ URL:https://judoalberta.com/wp-content/uploads/2026/08/Final-2026-2027-DRAF
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-24-bc-absolute--spring-open@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:BC Absolute: Spring Open (BJJ tournament)
@@ -688,7 +595,7 @@ URL:https://www.instagram.com/p/DfAcZZVJQpf/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-24-sio-spring-classic-2027@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:SIO Spring Classic 2027 (BJJ tournament) [tentative]
@@ -699,7 +606,7 @@ URL:https://smoothcomp.com/en/event/34199
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-01-ava-edmonton-2027@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:AVA Edmonton 2027 (GRAPPLING tournament)
@@ -710,7 +617,7 @@ URL:https://avagrappling.smoothcomp.com/en/event/32541
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-01-grappling-industries-vancouver@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Grappling Industries Vancouver (BJJ tournament)
@@ -721,7 +628,7 @@ URL:https://grapplingindustries.smoothcomp.com/en/event/32092
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-01-katsuta-cup@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Katsuta Cup (JUDO tournament) [tentative]
@@ -735,7 +642,7 @@ URL:https://judoalberta.com/wp-content/uploads/2026/08/Final-2026-2027-DRAF
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-07-judo-alberta-provincial-camp@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270510
 SUMMARY:Judo Alberta Provincial Camp (JUDO camp) [tentative]
@@ -750,7 +657,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-14-judo-alberta-regional-camp--edmonton-@jiujitsu.designspore.c
  o
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Judo Alberta Regional Camp (Edmonton) (JUDO camp) [tentative]
@@ -764,7 +671,7 @@ URL:https://judoalberta.com/wp-content/uploads/2026/08/Final-2026-2027-DRAF
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-15-ava-western-2027@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:AVA Western 2027 (GRAPPLING tournament)
@@ -775,7 +682,7 @@ URL:https://avagrappling.smoothcomp.com/en/event/32542
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-15-judo-alberta-regional-camp--calgary-@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Judo Alberta Regional Camp (Calgary) (JUDO camp) [tentative]
@@ -790,7 +697,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-20-2027-open-national-judo-championships@jiujitsu.designspore.c
  o
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270524
 SUMMARY:2027 Open National Judo Championships (JUDO tournament)
@@ -805,7 +712,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-23-judo-canada-national-training-camp--post-nationals-@jiujitsu
  .designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270526
 SUMMARY:Judo Canada National Training Camp (post-Nationals) (JUDO camp) [te
@@ -821,7 +728,7 @@ URL:https://judoalberta.com/wp-content/uploads/2026/08/Final-2026-2027-DRAF
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-29-eyjs-monthly---intro-referee-seminar@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:EYJS Monthly + Intro Referee Seminar (JUDO tournament) [tentative]
@@ -836,7 +743,7 @@ URL:https://judoalberta.com/wp-content/uploads/2026/08/Final-2026-2027-DRAF
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-19-peak-grappling-summerslam-2027@jiujitsu.designspore.co
-DTSTAMP:20261121T071948Z
+DTSTAMP:20261201T162056Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Peak Grappling SummerSlam 2027 (BJJ tournament) [tentative]
