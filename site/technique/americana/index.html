@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Americana · 3 steps · Shi Mizu Dojo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@700;800&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root { --blue: #0556A8; --deep: #033E78; --kinari: #EEE9DD; --paper: #F6F3EC; --ink: #1C2430; --mut: #5B6472; --shu: #C8402A; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.55 "Zen Kaku Gothic New", system-ui, sans-serif; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 32px 16px 64px; }
+  .kicker { margin: 0; color: var(--shu); font: 700 .95rem/1 "Zen Kaku Gothic New", sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+  h1 { margin: .4rem 0 .3rem; font: 800 clamp(2rem, 4.6vw, 3.2rem)/1.05 "Shippori Mincho B1", serif; }
+  .lede { margin: 0 0 1.6rem; color: var(--mut); max-width: 44rem; }
+  .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; list-style: none; margin: 0; padding: 0; }
+  .steps li { background: #fff; border: 1px solid #DDD6C8; }
+  .steps svg { display: block; width: 100%; height: auto; }
+  .cap { padding: 14px 16px 18px; border-top: 1px solid #E7E1D4; }
+  .cap h2 { display: flex; gap: .6rem; align-items: baseline; margin: 0 0 .25rem; font: 800 1.35rem/1.15 "Shippori Mincho B1", serif; }
+  .cap h2 span { color: var(--blue); font-size: 1.9rem; }
+  .cap p { margin: 0; color: var(--mut); font-size: .98rem; }
+  .anim { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 24px; align-items: center; margin-top: 40px; background: var(--blue); color: var(--kinari); padding: 20px; }
+  .anim svg { display: block; width: 100%; height: auto; background: #fff; }
+  .anim h2 { margin: 0 0 .4rem; font: 800 1.8rem/1.1 "Shippori Mincho B1", serif; }
+  .anim p { margin: 0 0 1rem; color: #D3E0F2; }
+  #now { font: 800 1.5rem/1.2 "Shippori Mincho B1", serif; color: #fff; min-height: 2.4em; margin: 0 0 1rem; }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+  button, .dl { min-height: 44px; padding: .6rem 1rem; font: 700 .95rem/1 "Zen Kaku Gothic New", sans-serif; background: var(--kinari); color: var(--deep); border: 0; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+  .key { display: flex; flex-wrap: wrap; gap: 18px; margin: 18px 0 0; color: var(--mut); font-size: .92rem; }
+  .key i { display: inline-block; width: 14px; height: 14px; margin-right: 6px; vertical-align: -2px; border: 2px solid var(--ink); }
+  .note { margin-top: 18px; color: var(--mut); font-size: .9rem; }
+  @media (max-width: 860px) { .steps, .anim { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="kicker">Technique test · Submission</p>
+  <h1>Americana (keylock)</h1>
+  <p class="lede">From side control. Seen from above: you are in the blue gi, your partner is on their back in the white gi.</p>
+
+  <ol class="steps">
+    <li><svg id="s1" viewBox="0 0 360 330" role="img" aria-label="Step 1: pin the far wrist"></svg>
+      <div class="cap"><h2><span>1</span>Pin the wrist</h2><p>Pin their far wrist to the mat beside their head. Palm up, elbow bent at a right angle.</p></div></li>
+    <li><svg id="s2" viewBox="0 0 360 330" role="img" aria-label="Step 2: figure-four grip"></svg>
+      <div class="cap"><h2><span>2</span>Figure-four grip</h2><p>Slide your other hand under their upper arm and grab your own wrist.</p></div></li>
+    <li><svg id="s3" viewBox="0 0 360 330" role="img" aria-label="Step 3: slide and lift"></svg>
+      <div class="cap"><h2><span>3</span>Paint the mat</h2><p>Slide their wrist down toward their hip and lift the elbow. Go slowly; let them tap.</p></div></li>
+  </ol>
+  <div class="key"><span><i style="background:#0556A8"></i>You (top)</span><span><i style="background:#fff"></i>Partner (bottom)</span><span><i style="background:#C8402A;border-color:#C8402A"></i>Movement</span></div>
+
+  <section class="anim">
+    <svg id="play" viewBox="0 0 360 330" role="img" aria-label="Animated Americana, looping through the three steps"></svg>
+    <div>
+      <h2>Animated</h2>
+      <p>The same drawing, moved between the three steps. This is the base for website animations and video clips.</p>
+      <p id="now"></p>
+      <div class="btns"><button id="pp" type="button">Pause</button><a class="dl" id="dl1" download="americana-step-1.svg">SVG 1</a><a class="dl" id="dl2" download="americana-step-2.svg">SVG 2</a><a class="dl" id="dl3" download="americana-step-3.svg">SVG 3</a></div>
+    </div>
+  </section>
+  <p class="note">Practise submissions only under an instructor's supervision. Apply them slowly and let go the moment your partner taps.</p>
+</main>
+
+<script>
+const C = { blue: "#0556A8", blueInk: "#022F5C", gi: "#FFFFFF", giInk: "#1C2430", skin: "#E7BE97", skinInk: "#6B4A33", hair: "#2B2420", shu: "#C8402A", beltB: "#F3F0E8", beltT: "#1A1A1A" };
+
+// Joint positions for each step (top-down view). B = partner on the bottom, T = you on top.
+const P = [
+  { // 1 pin the wrist
+    Ble: [300,130], Blw: [302,60], Bre: [108,150], Brw: [84,196],
+    Tle: [236,44], Tlh: [300,58], Tre: [252,214], Trh: [304,182], Th: [228,112], lift: 0, tap: 0 },
+  { // 2 figure-four
+    Ble: [300,130], Blw: [302,60], Bre: [108,150], Brw: [84,196],
+    Tle: [236,44], Tlh: [300,58], Tre: [282,162], Trh: [281,62], Th: [228,112], lift: 0, tap: 0 },
+  { // 3 slide wrist to hip, lift elbow
+    Ble: [298,134], Blw: [306,104], Bre: [104,146], Brw: [124,168],
+    Tle: [244,62], Tlh: [305,102], Tre: [278,170], Trh: [292,98], Th: [222,114], lift: 1, tap: 1 },
+];
+const FIX = { // joints that never move
+  Bh: [165,62], Bn: [165,102], Bhip: [165,248], Blsh: [203,122], Brsh: [127,122],
+  BlH: [181,252], BlK: [196,318], BlF: [200,390], BrH: [149,252], BrK: [134,318], BrF: [130,390],
+  Thip: [72,180], Tn: [204,146], Tlsh: [186,111], Trsh: [206,185],
+  TaH: [82,200], TaK: [122,262], TaF: [60,322], TbH: [64,168], TbK: [14,196], TbF: [-34,240],
+};
+
+const lerp = (a, b, t) => a + (b - a) * t;
+function mix(p, q, t) { const o = {}; for (const k in p) o[k] = Array.isArray(p[k]) ? [lerp(p[k][0], q[k][0], t), lerp(p[k][1], q[k][1], t)] : lerp(p[k], q[k], t); return o; }
+
+// --- drawing helpers: each "group" draws all its outlines first, then all its fills, so joints have no seams
+const f = n => n.toFixed(1);
+function seg(a, b, w, fill, ink) { return { t: "seg", a, b, w, fill, ink }; }
+function dot(c, r, fill, ink) { return { t: "dot", c, r, fill, ink }; }
+function quad(n, h, wn, wh, fill, ink) { // tapered torso from neck n to hip h
+  const dx = h[0] - n[0], dy = h[1] - n[1], L = Math.hypot(dx, dy), px = -dy / L, py = dx / L;
+  const pts = [[n[0] + px * wn / 2, n[1] + py * wn / 2], [h[0] + px * wh / 2, h[1] + py * wh / 2], [h[0] - px * wh / 2, h[1] - py * wh / 2], [n[0] - px * wn / 2, n[1] - py * wn / 2]];
+  return { t: "poly", pts, fill, ink };
+}
+function band(n, h, at, w, fill, ink) { // belt across a torso
+  const x = lerp(n[0], h[0], at), y = lerp(n[1], h[1], at), dx = h[0] - n[0], dy = h[1] - n[1], L = Math.hypot(dx, dy), px = -dy / L, py = dx / L;
+  return seg([x + px * w / 2, y + py * w / 2], [x - px * w / 2, y - py * w / 2], 9, fill, ink);
+}
+function shapeSVG(s, outline) {
+  const O = 5;
+  if (s.t === "seg") return `<line x1="${f(s.a[0])}" y1="${f(s.a[1])}" x2="${f(s.b[0])}" y2="${f(s.b[1])}" stroke="${outline ? s.ink : s.fill}" stroke-width="${f(outline ? s.w + O : s.w)}" stroke-linecap="round"/>`;
+  if (s.t === "dot") return `<circle cx="${f(s.c[0])}" cy="${f(s.c[1])}" r="${f(outline ? s.r + O / 2 : s.r)}" fill="${outline ? s.ink : s.fill}"/>`;
+  const d = s.pts.map(p => f(p[0]) + "," + f(p[1])).join(" ");
+  return outline ? `<polygon points="${d}" fill="${s.ink}" stroke="${s.ink}" stroke-width="${O}" stroke-linejoin="round"/>` : `<polygon points="${d}" fill="${s.fill}" stroke="${s.fill}" stroke-width="1" stroke-linejoin="round"/>`;
+}
+const group = arr => arr.map(s => shapeSVG(s, true)).join("") + arr.map(s => shapeSVG(s, false)).join("");
+
+function figure(p) {
+  const F = FIX, g = C.gi, gi = C.giInk, b = C.blue, bi = C.blueInk, sk = C.skin, si = C.skinInk;
+  const up = p.lift * 3; // the lifted arm is a little closer to the camera
+  let out = "";
+  // partner: legs, torso, head
+  out += group([seg(F.BlH, F.BlK, 36, g, gi), seg(F.BlK, F.BlF, 30, g, gi), seg(F.BrH, F.BrK, 36, g, gi), seg(F.BrK, F.BrF, 30, g, gi), quad(F.Bn, F.Bhip, 84, 66, g, gi)]);
+  out += `<path d="M150 108 L165 170 L180 108" fill="none" stroke="${gi}" stroke-width="2.5" stroke-linejoin="round"/>`; // lapels
+  out += group([band(F.Bn, F.Bhip, .86, 70, C.beltB, gi)]);
+  out += group([dot(F.Bh, 26, sk, si)]) + `<path d="M140 58 A26 26 0 0 1 190 58 L186 50 A22 22 0 0 0 144 50 Z" fill="${C.hair}"/>`;
+  // you: legs
+  out += group([seg(F.TaH, F.TaK, 38, b, bi), seg(F.TaK, F.TaF, 30, b, bi), dot(F.TaF, 13, sk, si), seg(F.TbH, F.TbK, 38, b, bi), seg(F.TbK, F.TbF, 30, b, bi)]);
+  // you: right arm (goes UNDER the partner's upper arm)
+  out += group([seg(F.Trsh, p.Tre, 28, b, bi), seg(p.Tre, p.Trh, 24, b, bi)]);
+  // partner's far arm, with a shadow when the elbow is lifted
+  if (p.lift > 0.01) out += `<line x1="${f(F.Blsh[0] + 4)}" y1="${f(F.Blsh[1] + 9)}" x2="${f(p.Ble[0] + 9)}" y2="${f(p.Ble[1] + 13)}" stroke="rgba(0,0,0,${f(.16 * p.lift)})" stroke-width="30" stroke-linecap="round"/>`;
+  out += group([seg(F.Blsh, p.Ble, 28 + up, g, gi), seg(p.Ble, p.Blw, 24 + up, g, gi), dot(p.Blw, 11, sk, si)]);
+  // you: torso, belt, neck, head (back of the head: hair)
+  out += group([quad(F.Tn, F.Thip, 78, 62, b, bi)]);
+  out += group([band(F.Tn, F.Thip, .88, 64, C.beltT, "#000")]);
+  out += group([dot(p.Th, 25, C.hair, "#000")]);
+  // partner's near arm (on your back; taps in step 3)
+  out += group([seg(F.Brsh, p.Bre, 26, g, gi), seg(p.Bre, p.Brw, 22, g, gi), dot(p.Brw, 10, sk, si)]);
+  // you: left arm pinning the wrist, then your right hand gripping your own left wrist
+  out += group([seg(F.Tlsh, p.Tle, 28, b, bi), seg(p.Tle, p.Tlh, 24, b, bi), dot(p.Tlh, 13, sk, si)]);
+  out += group([dot(p.Trh, 12.5, sk, si)]);
+  return out;
+}
+
+const ARROW = `<defs><marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="${C.shu}"/></marker></defs>`;
+const lbl = (x, y, t, a = "start") => `<text x="${x}" y="${y}" fill="${C.shu}" font-family="Zen Kaku Gothic New, sans-serif" font-weight="700" font-size="13" text-anchor="${a}">${t}</text>`;
+const arrow = d => `<path d="${d}" fill="none" stroke="${C.shu}" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ah)"/>`;
+const MARKS = [
+  `<circle cx="302" cy="60" r="22" fill="none" stroke="${C.shu}" stroke-width="3" stroke-dasharray="5 5"/>` + arrow("M340 20 L318 42") + lbl(338, 16, "pin", "middle"),
+  arrow("M246 236 C232 190, 246 120, 266 84") + lbl(214, 252, "under the arm,") + lbl(214, 268, "grab your wrist"),
+  arrow("M336 62 C348 78, 348 96, 334 112") + lbl(352, 56, "slide", "end") + arrow("M300 186 C318 182, 326 168, 318 152") + lbl(330, 200, "lift", "middle") + taps([124, 168]),
+];
+function taps(c, o = 1) { let s = ""; for (const a of [-2.0, -1.55, -1.1]) s += `<line x1="${f(c[0] + Math.cos(a) * 18)}" y1="${f(c[1] + Math.sin(a) * 18)}" x2="${f(c[0] + Math.cos(a) * 28)}" y2="${f(c[1] + Math.sin(a) * 28)}" stroke="${C.shu}" stroke-width="3" stroke-linecap="round" opacity="${o}"/>`; return s + `<text x="${c[0] + 4}" y="${c[1] - 34}" fill="${C.shu}" font-family="Zen Kaku Gothic New, sans-serif" font-weight="700" font-size="13" text-anchor="middle" opacity="${o}">tap</text>`; }
+
+const MAT = `<rect width="360" height="330" fill="#F2EEE4"/><g stroke="#E2DACB" stroke-width="2">${[0,1,2,3].map(i => `<line x1="${i * 120}" y1="0" x2="${i * 120}" y2="330"/>`).join("")}<line x1="0" y1="165" x2="360" y2="165"/></g>`;
+const svgDoc = inner => `<defs><clipPath id="cp"><rect width="360" height="330"/></clipPath></defs>${ARROW}<g clip-path="url(#cp)">${MAT}${inner}</g>`;
+
+P.forEach((p, i) => {
+  const html = svgDoc(figure({ ...p }) + MARKS[i]);
+  document.getElementById("s" + (i + 1)).innerHTML = html;
+  const file = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330">${html}</svg>`;
+  document.getElementById("dl" + (i + 1)).href = URL.createObjectURL(new Blob([file], { type: "image/svg+xml" }));
+});
+
+// --- animation: hold each step, ease between them, loop
+const TL = [ // [from, to, seconds] ; from===to means hold
+  [0, 0, 1.3], [0, 1, 1.0], [1, 1, 1.3], [1, 2, 1.4], [2, 2, 1.8], [2, 0, 1.1],
+];
+const CAPS = ["1 · Pin the wrist", "2 · Figure-four grip", "3 · Paint the mat — tap"];
+const total = TL.reduce((s, x) => s + x[2], 0);
+const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const play = document.getElementById("play"), now = document.getElementById("now");
+let t0 = performance.now(), paused = matchMedia("(prefers-reduced-motion: reduce)").matches, pausedAt = 0;
+function frame(ms) {
+  let t = ((ms - t0) / 1000) % total, i = 0;
+  while (t > TL[i][2]) { t -= TL[i][2]; i++; }
+  const [a, b, d] = TL[i], k = ease(t / d), p = mix(P[a], P[b], k);
+  const cap = a === b ? CAPS[a] : CAPS[k < .5 ? a : b];
+  const tapOn = a === 2 && b === 2 ? Math.min(1, t / .5) : 0;
+  play.innerHTML = svgDoc(figure(p) + (tapOn ? taps(p.Brw, tapOn) : ""));
+  if (now.textContent !== cap) now.textContent = cap;
+  if (!paused) requestAnimationFrame(frame);
+}
+const pp = document.getElementById("pp");
+pp.onclick = () => { paused = !paused; pp.textContent = paused ? "Play" : "Pause"; if (paused) pausedAt = performance.now(); else { t0 += performance.now() - pausedAt; requestAnimationFrame(frame); } };
+if (paused) { pp.textContent = "Play"; pausedAt = performance.now(); frame(t0 + 1); } else requestAnimationFrame(frame);
+</script>
+</body>
+</html>
